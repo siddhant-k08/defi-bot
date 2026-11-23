@@ -2,6 +2,13 @@
 
 A small ETH price watcher that asks Gemini whether to swap or hold after a price move. When enabled, it submits a fixed-value Sepolia transaction through 1Claw; server-side 1Claw guardrails still apply. Transactions are disabled by default.
 
+## Project layout
+
+- `src/` contains the bot and standalone price watcher.
+- `scripts/` contains vault checks and the test transaction command.
+- `docs/` contains the full 1Claw reference documentation.
+- `.env.example` and `package.json` remain at the project root.
+
 ## Requirements
 
 - Node.js 20.6 or newer (for `--env-file`)
