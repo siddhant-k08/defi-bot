@@ -1,1 +1,22 @@
+# Dependencies and package manager logs
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Local/editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime output
+*.log
+coverage/
+dist/
+build/
