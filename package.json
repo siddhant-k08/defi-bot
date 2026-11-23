@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "description": "A cautious ETH price watcher and testnet trading example using 1Claw guardrails.",
   "private": true,
-  "main": "ai-bot.mjs",
+  "main": "src/ai-bot.mjs",
   "scripts": {
-    "start": "node --env-file=.env ai-bot.mjs",
-    "watch:price": "node price-watcher.js",
-    "check:vault": "node --env-file=.env check-vault.mjs",
-    "check:secret": "node --env-file=.env check-secret.mjs",
-    "send:test": "node --env-file=.env send-test.mjs"
+    "start": "node --env-file=.env src/ai-bot.mjs",
+    "watch:price": "node src/price-watcher.js",
+    "check:vault": "node --env-file=.env scripts/check-vault.mjs",
+    "check:secret": "node --env-file=.env scripts/check-secret.mjs",
+    "send:test": "node --env-file=.env scripts/send-test.mjs"
   },
   "keywords": [],
   "author": "",

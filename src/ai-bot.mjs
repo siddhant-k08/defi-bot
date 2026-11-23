@@ -3,7 +3,7 @@
 // The model only chooses swap or hold. 1Claw guardrails decide whether money moves.
 // Built to minimize 1Claw requests: the key is cached, AI calls are throttled.
 //
-// Run:  node --env-file=.env ai-bot.mjs
+// Run:  npm start
 
 import { createClient } from "@1claw/sdk";
 

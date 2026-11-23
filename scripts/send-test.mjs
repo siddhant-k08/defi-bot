@@ -1,6 +1,6 @@
 // send-test.mjs
 // Submits test transactions through the 1Claw Intents API.
-// Usage: node --env-file=.env send-test.mjs <allowed | bad-recipient | too-big>
+// Usage: npm run send:test -- <allowed | bad-recipient | too-big>
 
 import { createClient } from "@1claw/sdk";
 
@@ -21,7 +21,7 @@ const scenarios = {
 
 const name = process.argv[2];
 if (!scenarios[name]) {
-  console.error("Usage: node --env-file=.env send-test.mjs <allowed | bad-recipient | too-big>");
+  console.error("Usage: npm run send:test -- <allowed | bad-recipient | too-big>");
   process.exit(1);
 }
 
