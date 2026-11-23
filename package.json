@@ -1,15 +1,20 @@
 {
   "name": "defi-bot",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A cautious ETH price watcher and testnet trading example using 1Claw guardrails.",
+  "private": true,
+  "main": "ai-bot.mjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node --env-file=.env ai-bot.mjs",
+    "watch:price": "node price-watcher.js",
+    "check:vault": "node --env-file=.env check-vault.mjs",
+    "check:secret": "node --env-file=.env check-secret.mjs",
+    "send:test": "node --env-file=.env send-test.mjs"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "@1claw/sdk": "^0.61.36"
   }
