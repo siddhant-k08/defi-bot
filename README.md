@@ -6,7 +6,7 @@ A small ETH price watcher that asks Gemini whether to swap or hold after a price
 
 - `src/` contains the bot and standalone price watcher.
 - `scripts/` contains vault checks and the test transaction command.
-- `docs/` contains the full 1Claw reference documentation.
+- 1Claw reference documentation lives at https://docs.1claw.co.
 - `.env.example` and `package.json` remain at the project root.
 
 ## Requirements
